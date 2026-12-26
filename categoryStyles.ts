@@ -11,6 +11,8 @@ export const CATEGORY_ORDER: Category[] = [
   Category.TIAN_GAN,
   Category.SHEN_SHA,
   Category.XING_SU,
+  Category.SHI_SHEN,
+  Category.GONG_WEI,
 ];
 
 export const CATEGORY_SHORT_MAP: Record<Category, string> = {
@@ -24,6 +26,8 @@ export const CATEGORY_SHORT_MAP: Record<Category, string> = {
   [Category.YAO_WEI]: '爻位',
   [Category.SHEN_SHA]: '神煞',
   [Category.XING_SU]: '星宿',
+  [Category.SHI_SHEN]: '十神',
+  [Category.GONG_WEI]: '宮位',
 };
 
 export interface CategoryTheme {
@@ -93,6 +97,18 @@ export const CATEGORY_THEMES: Record<Category, CategoryTheme> = {
     cardBorder: 'border-slate-200',
     accentText: 'text-slate-800',
     tagBg: 'bg-white/90 border-slate-200/80 text-slate-800',
+  },
+  [Category.SHI_SHEN]: {
+    cardBg: 'bg-fuchsia-50/75',
+    cardBorder: 'border-fuchsia-200/80',
+    accentText: 'text-fuchsia-900',
+    tagBg: 'bg-white/90 border-fuchsia-200/60 text-slate-800',
+  },
+  [Category.GONG_WEI]: {
+    cardBg: 'bg-lime-50/80',
+    cardBorder: 'border-lime-200/80',
+    accentText: 'text-lime-900',
+    tagBg: 'bg-white/90 border-lime-200/60 text-slate-800',
   },
 };
 

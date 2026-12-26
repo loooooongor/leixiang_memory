@@ -110,6 +110,9 @@ export const INITIAL_DATA: Omit<Card, 'id' | 'mastered'>[] = [
   { category: Category.GUAN_XI, front: '合', back: '在一起、結合、牽絆、合作' },
   { category: Category.GUAN_XI, front: '刑', back: '刑傷、折磨、刑罰、阻滯' },
   { category: Category.GUAN_XI, front: '害', back: '暗中損害、離間、陷害' },
+  { category: Category.GUAN_XI, front: '墓庫', back: '收藏、收納、入庫、受限、歸宿、儲藏、封閉、聚集、隱蔽、等待時機' },
+  { category: Category.GUAN_XI, front: '藏', back: '隱藏、暗藏、內在、潛伏、不顯露、私下、深層、根基、蓄勢' },
+  { category: Category.GUAN_XI, front: '透', back: '顯露、表現、公開、透出、外顯、明顯、發散、展現、表象' },
 
   // 爻位類象
   { category: Category.YAO_WEI, front: '上爻', back: '遠方，盡頭，黃泉路，頭，高，祖上，鄰居，宗廟，髮，帽子，老人' },
@@ -148,5 +151,23 @@ export const INITIAL_DATA: Omit<Card, 'id' | 'mastered'>[] = [
   { category: Category.SHEN_SHA, front: '喪門', back: '取法：後年太歲。象意：門戶、失望、不自信。' },
   { category: Category.SHEN_SHA, front: '吊客', back: '取法：前年太歲。象意：高處、上吊、喪事。' },
   { category: Category.SHEN_SHA, front: '大耗', back: '取法：太歲所沖之位。象意：損耗、花費。' },
-  { category: Category.SHEN_SHA, front: '小耗', back: '取法：舊太歲所沖之位。象意：損耗、花費。' }
+  { category: Category.SHEN_SHA, front: '小耗', back: '取法：舊太歲所沖之位。象意：損耗、花費。' },
+
+  // 十神類象
+  { category: Category.SHI_SHEN, front: '比肩', back: '朋友，同輩，兄弟，競爭，合作，自主，獨立，固執，分財，夥伴，幫身' },
+  { category: Category.SHI_SHEN, front: '劫財', back: '競爭，奪財，衝動，義氣，異性手足，合作，投機，破財，膽大，豪爽，爭搶' },
+  { category: Category.SHI_SHEN, front: '食神', back: '才華，福氣，享受，飲食，口福，溫和，善良，表達，藝術，晚輩，自由，財源' },
+  { category: Category.SHI_SHEN, front: '傷官', back: '聰明，傲氣，創新，叛逆，口才，技藝，情緒化，突破，變革，才藝，批評，不服管' },
+  { category: Category.SHI_SHEN, front: '偏財', back: '意外之財，投資，經商，父親，交際，慷慨，流動財，機會，情緣，人脈，大財' },
+  { category: Category.SHI_SHEN, front: '正財', back: '薪資，穩定收入，妻子，節儉，務實，責任，資產，守財，本分，日常開銷' },
+  { category: Category.SHI_SHEN, front: '七殺', back: '壓力，權威，魄力，小人，危難，果斷，執行力，競爭，官災，偏夫，武職，嚴格' },
+  { category: Category.SHI_SHEN, front: '正官', back: '名聲，職位，規矩，責任，約束，法律，長官，丈夫，自律，傳統，體面，秩序' },
+  { category: Category.SHI_SHEN, front: '偏印', back: '靈感，玄學，孤僻，冷門，研究，繼母，敏感，多疑，宗教，哲學，直覺，變通' },
+  { category: Category.SHI_SHEN, front: '正印', back: '母親，貴人，學歷，文書，保護，慈善，穩定，名譽，修養，依賴，寬容，房產' },
+
+  // 宮位類象
+  { category: Category.GONG_WEI, front: '年柱', back: '祖上，長輩，父母，童年，根基，遠方，國家，大環境，早年，頭面' },
+  { category: Category.GONG_WEI, front: '月柱', back: '父母，兄弟，青年，事業，環境，門戶，社會，提綱，工作，胸腹' },
+  { category: Category.GONG_WEI, front: '日柱', back: '自己，配偶，中年，內心，家庭，核心，婚姻，身體，腰腹' },
+  { category: Category.GONG_WEI, front: '時柱', back: '子女，晚輩，晚年，結果，歸宿，下屬，想法，投資，腿腳，最終走向' }
 ];

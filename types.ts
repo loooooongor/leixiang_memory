@@ -8,7 +8,9 @@ export enum Category {
   TIAN_GAN = '天干類象',
   GUAN_XI = '作用關係',
   YAO_WEI = '爻位類象',
-  SHEN_SHA = '神煞'
+  SHEN_SHA = '神煞',
+  SHI_SHEN = '十神類象',
+  GONG_WEI = '宮位類象'
 }
 
 export interface Card {
